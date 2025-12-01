@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build папки
+Debug/
+Release/
+x64/
+x86/
+ipch/
+
+# CMake (ако има)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Други временно генерирани неща
+*.log
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.aps
+*.ncb
+*.opendb
+*.vc.db
